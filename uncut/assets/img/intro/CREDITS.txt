@@ -1,0 +1,23 @@
+《终电少女》交互式开场动画 · 实拍素材来源与授权
+=====================================================
+
+以下 4 张实拍夜景图下载自 Pexels（https://www.pexels.com），遵循 Pexels License：
+免费用于个人与商业项目、无需署名、允许裁剪与修改（禁止转售原图或暗示模特/品牌代言）。
+本项目中仅做了 16:9 裁切与缩放（tools/fetch_intro_assets.py）。
+
+文件               Pexels 编号  原始标题 / 作者（页面）
+platform.jpg       17095446    Black and White Photo of an Empty Railway Platform at La Louviere-Sud Station at Night, Belgium
+                                （Emmanuel Codden） https://www.pexels.com/photo/17095446/
+carriage.jpg       11912850    Inside a Subway Train
+                                （Natasha Filippovskaya） https://www.pexels.com/photo/inside-a-subway-train-11912850/
+tunnel.jpg         13865985    Railroad Tracks in Tunnel in Dark
+                                （George Zografidis） https://www.pexels.com/photo/railroad-tracks-in-tunnel-in-dark-13865985/
+tracks.jpg         4846966     Railway Tracks at Night
+                                （Ludvig Hedenborg） https://www.pexels.com/photo/railway-tracks-at-night-4846966/
+
+灵感与考据（非素材）：
+- 「きさらぎ駅」都市传说：2004-01-08 起于 2ch 匿名版的实况帖，"电车二十多分钟不停站、抵达不存在的无人站"，
+  与《终电少女》的末班车怪谈结构呼应；开场中的「実況中継 / 2004.01.08 / きさらぎ」（完整版）即致敬于此。
+- 恐怖片片头手法参考：titles over picture、split/glitch typography、慢推压迫感。
+
+开场动画中的闪帧（仅完整版）复用游戏既有 PPT 原稿素材：cg_bag_head.png、cg_gap_hang.png。

@@ -1,0 +1,29 @@
+《终电少女》小游戏音频素材来源与授权说明
+==========================================
+
+一、程序合成原创音频（本项目原创，无第三方版权）
+--------------------------------------------------
+生成脚本：tools/synth_audio.py（numpy + scipy 纯代码合成）
+- bgm/title.wav   标题曲《终电挽歌》：D 小调 72 BPM，八音盒 + 暖 pad + 低音
+- bgm/game.wav    游戏内悬疑曲《终电悬疑》：D 小调 80 BPM，心跳低鼓 + 暗色贝斯 + 机械滴答 + 弓弦旋律 + 主题残影
+- bgm/warm.wav    温暖变奏《放晴》：D 大调 76 BPM，与主题同动机转大调，钢琴 + 弦乐 + 竖琴
+- amb/*.wav       环境循环：station 夜晚车站 / train 电车车厢 / home 真纪家 / street 白天街道 / wind 裂口风声
+- sfx/*.wav       31 个节点音效（脚步、电话铃、拍窗、金属撕裂、骨折、咬合等）
+
+三首 BGM 共用同一个「终电」主题动机，首尾无缝循环（混响尾音回卷处理）。
+
+二、下载的真人声音素材（均来自 freesound.org，授权 Creative Commons 0 公共领域）
+--------------------------------------------------
+文件                     作者              原始标题                              链接
+voice/scream_girl.mp3    tomattka          Girl Screaming_01.wav                 https://freesound.org/people/tomattka/sounds/400183/
+voice/scream_female.mp3  CalGre            Female Scream.wav                     https://freesound.org/people/CalGre/sounds/467126/
+voice/laugh_insane.mp3   mvVoiceActing     Insane girl laughter                  https://freesound.org/people/mvVoiceActing/sounds/368385/
+voice/laugh_creepy.mp3   Feveryfox         Creepy woman laughter with echo       https://freesound.org/people/Feveryfox/sounds/779213/
+voice/whisper_creepy.mp3 RaspberryTickle   Creepy Whispering                     https://freesound.org/people/RaspberryTickle/sounds/234044/
+voice/phone_ring.mp3     robotjay          Phone Old Landline Ringing            https://freesound.org/people/robotjay/sounds/275163/
+
+以上素材授权协议：CC0 1.0 Universal（公共领域贡献）
+https://creativecommons.org/publicdomain/zero/1.0/
+
+交互式开场动画新增合成音效（无外部素材，由 tools/synth_intro_audio.py 程序合成）：
+sfx/intro_train_arrive.wav / intro_door.wav / intro_glitch.wav / intro_whoosh.wav / intro_title_hit.wav

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>終電少女</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="viewport">
+  <div id="stage" aria-label="終電少女 游戏舞台">
+
+    <!-- 加载画面 -->
+    <section id="screen-loading" class="screen is-active">
+      <div class="loading-logo">終電少女</div>
+      <div class="loading-sub">THE END:難を逃れる</div>
+      <div class="loading-bar"><i id="loading-fill"></i></div>
+      <div class="loading-text" id="loading-text">正在准备末班电车……</div>
+    </section>
+
+    <!-- 交互式开场动画 -->
+    <section id="screen-intro" class="screen">
+      <div id="intro-root" class="intro-root" data-mode="gentle" data-scene="standby">
+        <img class="intro-photo" id="intro-photo-a" alt="">
+        <img class="intro-photo" id="intro-photo-b" alt="">
+        <div class="intro-grade"></div>
+        <div class="intro-scanlines"></div>
+        <div class="intro-vignette"></div>
+        <div class="intro-grain"></div>
+        <div class="intro-hud">
+          <div class="intro-live"><span class="intro-live-dot"></span><span id="intro-live-text">実況中継</span></div>
+          <div class="intro-date">2004.01.08</div>
+          <div class="intro-clock" id="intro-clock">23:47</div>
+        </div>
+        <div class="intro-board" id="intro-board"></div>
+        <div class="intro-posts" id="intro-posts"></div>
+        <div class="intro-caption" id="intro-caption"></div>
+        <div class="intro-hotspot" id="intro-hotspot"><span>车窗</span></div>
+        <div class="intro-action" id="intro-action">
+          <button type="button" class="intro-btn" id="intro-action-btn"><span class="hold-ring" id="intro-hold-ring"></span><span class="intro-btn-text" id="intro-btn-text"></span></button>
+        </div>
+        <div class="intro-ghost" id="intro-ghost"></div>
+        <div class="intro-flash" id="intro-flash"></div>
+        <div class="intro-titlecard" id="intro-titlecard">
+          <div class="intro-title-main" data-text="終電少女">終電少女</div>
+          <div class="intro-title-sub">THE END:難を逃れる</div>
+          <div class="intro-title-hint">点击进入标题画面</div>
+        </div>
+        <button type="button" class="intro-skip" id="intro-skip">跳过开场 ▶▶</button>
+      </div>
+    </section>
+
+    <!-- 标题画面 -->
+    <section id="screen-title" class="screen">
+      <div class="title-main"></div>
+      <div class="title-panel"></div>
+      <div class="title-shade"></div>
+      <div class="title-logo" aria-label="終電少女">
+        <span class="tl tl-1">終</span><span class="tl tl-2">電</span><span class="tl tl-3">少</span><span class="tl tl-4">女</span>
+      </div>
+      <nav class="title-menu" aria-label="主菜单">
+        <button class="tbtn" id="btn-start"><span class="tbtn-bar"></span><span class="tbtn-label">开始新游戏</span></button>
+        <button class="tbtn" id="btn-load-title"><span class="tbtn-bar"></span><span class="tbtn-label">存档</span><span class="tbtn-note" id="title-save-note"></span></button>
+        <button class="tbtn" id="btn-settings-title"><span class="tbtn-bar"></span><span class="tbtn-label">设置</span></button>
+      </nav>
+      <div class="title-endings" id="title-endings"></div>
+      <button type="button" class="title-replay" id="btn-intro-replay">▶ 重看开场</button>
+      <div class="audio-hint" id="audio-hint"><span class="audio-hint-dot"></span>点击任意处开启声音</div>
+    </section>
+
+    <!-- 游戏画面 -->
+    <section id="screen-game" class="screen">
+      <div id="scene">
+        <img class="scene-bg" id="bg-a" alt="">
+        <img class="scene-bg" id="bg-b" alt="">
+        <div class="scene-shade"></div>
+        <img class="sprite" id="sprite" alt="">
+        <div class="scene-vignette" id="scene-vignette"></div>
+        <div class="scene-flash" id="scene-flash"></div>
+        <div class="scene-red" id="scene-red"></div>
+      </div>
+
+      <div id="topbar">
+        <button class="ibtn" data-act="save" title="存档 / 读档">存档</button>
+        <button class="ibtn" data-act="settings" title="设置">设置</button>
+        <button class="ibtn" data-act="history" title="对话历史">历史</button>
+        <button class="ibtn" data-act="title" title="返回标题">标题</button>
+      </div>
+
+      <div id="dialogue" class="dialogue">
+        <div class="dialogue-head"><span id="speaker" class="speaker"></span></div>
+        <div id="dialogue-text" class="dialogue-text"></div>
+        <div id="next-ind" class="next-ind"></div>
+      </div>
+
+      <div id="advance-hint" class="advance-hint"><span class="advance-chevron"></span>点击屏幕继续</div>
+
+      <div id="choice-layer" class="choice-layer">
+        <div class="choice-inner">
+          <div class="choice-prompt" id="choice-prompt"></div>
+          <div class="choice-list" id="choice-list"></div>
+        </div>
+      </div>
+
+      <div id="blank-layer" class="blank-layer"></div>
+    </section>
+
+    <!-- 结局画面 -->
+    <section id="screen-ending" class="screen">
+      <div class="ending-bg"></div>
+      <div class="ending-rays"></div>
+      <div class="ending-top">
+        <div class="ending-no" id="ending-no"></div>
+        <div class="ending-tag" id="ending-tag"></div>
+      </div>
+      <div class="ending-center">
+        <div class="ending-name" id="ending-name"></div>
+        <div class="ending-desc" id="ending-desc"></div>
+        <div class="ending-cond" id="ending-cond"></div>
+      </div>
+      <div class="ending-the-end" id="ending-the-end"></div>
+      <div class="ending-progress" id="ending-progress"></div>
+      <div class="ending-actions">
+        <button class="ebtn" id="btn-ending-retry">从最后的选择重来</button>
+        <button class="ebtn primary" id="btn-ending-title">返回标题</button>
+      </div>
+    </section>
+
+    <!-- 全局提示条（置于 stage 层级，保证显示在弹窗遮罩之上） -->
+    <div id="toast" class="toast"></div>
+
+    <!-- 弹窗 -->
+    <div id="modal-backdrop" class="modal-backdrop" aria-hidden="true">
+      <div id="modal" class="modal" role="dialog" aria-modal="true"></div>
+    </div>
+
+  </div>
+</div>
+
+<script src="js/story.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/intro-config.js"></script>
+<script src="js/intro.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
